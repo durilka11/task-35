@@ -1,0 +1,278 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.logo_text {
+    display: block;
+    width: 100px;
+    height: 100px;
+    margin-left: 87px;
+    padding-top: 20px;
+    float: left;
+    font-size: 34px;
+    font-family: 'CreteRound', serif;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.4s;
+}
+
+.loaded .logo_text
+{
+    opacity: 1;
+    transform: translateY(0);
+}
+/* Обновленные стили для меню-контейнера */
+.menu-container {
+    display: flex;
+    align-items: center;
+}
+/* Общие стили для элементов шапки */
+.top_menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffffff;
+    padding: 10px 20px;
+    position: relative;
+    z-index: 1;
+}
+
+
+
+.block_1 {
+    display: block;
+    width: 400px;
+    margin-left: 55px;
+    margin-top: 50px;
+    height: 500px;
+    float: left;
+
+}
+
+
+
+
+.heading {
+    font-size: 58px;
+    font-family: 'CreteRound', serif;
+    line-height: 1;
+    opacity: 0;
+    transform: translateY(70px);
+    transition: all 1.5s;
+    
+}
+
+.loaded .heading
+{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+
+.plain_text {
+    margin-top: 57px;
+    font-size: 15px;
+    font-family: 'Lato', sans-serif;
+    line-height: 1,5;
+    opacity: 0;
+    transform: translateY(70px);
+    transition: all 2s;
+}
+
+.loaded .plain_text
+{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.button_heading {
+    margin-top: 52px;
+    opacity: 0;
+    transform: translateY(70px);
+    transition: all 2s;
+}
+
+.loaded .button_heading
+{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+.button1_block_1 {
+    font-family: 'Lato', sans-serif;
+    border-radius: 30px;
+    line-height: 40px;
+    color: #f0f2fd;
+    background-color: #233fe2;
+    box-shadow: none;
+    border: none;
+    font-size: 15px;
+    margin: 20px 0;
+    cursor: pointer;
+    outline: none;
+    width: 152px;
+    height: 50px;
+    margin-right: 20px;
+}
+
+.button1_block_1:hover {
+    background-color: #5060be;
+}
+
+.button2_block_1 {
+    font-family: 'Lato', sans-serif;
+    padding: 5px 20px;
+    border-radius: 30px;
+    line-height: 40px;
+    color: #060c31;
+    background-color: #ffffff;
+    box-shadow: none;
+    border-color: #f8a1a3;
+    border-style: solid;
+    font-size: 15px;
+    margin: 20px 0;
+    cursor: pointer;
+    outline: none;
+    width: 152px;
+    height: 50px;
+    margin-right: 20px;
+}
+
+.button2_block_1:hover {
+    background-color: #c5c6c9;
+}
+
+.block_2 {
+    height: 520px;
+    width: 717px;
+    margin-left: 733px;
+    opacity: 0;
+    transform: translateY(70px);
+    transition: all 1.5s;
+}
+
+.loaded .block_2
+{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.sponsors {
+    margin-top: 50px;
+    text-align: right;
+    padding-right: 75px;
+    display: block;
+    opacity: 0;
+    transform: translateY(70px);
+    transition: all 1.5s;
+}
+
+.loaded .sponsors
+{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.sponsors img {
+    width: 50px;
+    height: 25px;
+    margin-right: 95px;
+    filter: grayscale(1);
+}
+.menu-container {
+    display: flex;
+    align-items: center;
+}
+
+.nav-toggle {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    margin-left: -20px;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    
+}
+
+.nav-toggle__bar {
+    background-color: #000;
+    height: 3px;
+    width: 25px;
+    margin: 2px 0;
+    
+}
+
+
+/* Стили для меню */
+.menu {
+   display: none;
+    background-color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    transition: opacity 0.3s ease;
+}
+
+.menu ul {
+    list-style-type: none;
+    padding: 0;
+    text-align: center;
+}
+
+.menu li {
+    margin: 10px 0;
+}
+
+.menu a {
+    text-decoration: none;
+    color: black;
+}
+
+/* Стили для эффекта при наведении */
+.menu a:hover {
+    background-color: gray;
+    color: white;
+}
+.menu-open {
+    display: block;
+    opacity: 1;
+}
+
+
+/* Стили для меню в линию на больших экранах */
+@media screen and (min-width: 750px) {
+   .menu {
+      display: none;
+        background-color: white;
+        position: fixed;
+        top: 300px;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 2;
+        padding: 40px; /* Увеличьте отступы по вертикали и горизонтали */
+        border-radius: 10px; /* Увеличьте радиус закругления углов */
+        box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.3); /* Увеличьте тень */
+        transition: opacity 0.3s ease;
+       width: 100%;
+    }
+    .menu li {
+        margin: 0 20px;
+    }
+    /* Стили для текста в меню */
+    .menu a {
+        font-size: 13px; /* Размер текста 13px */
+        line-height: 45px; /* Расстояние между элементами 45px */
+    }
+    .nav-toggle {
+    position: fixed;
+    }
+
+}
